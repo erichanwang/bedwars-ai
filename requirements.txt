@@ -1,0 +1,8 @@
+numpy
+torch
+opencv-python-headless
+gymnasium
+mss
+pynput
+tensorboard
+pytest
